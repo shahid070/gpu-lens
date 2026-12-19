@@ -2,6 +2,8 @@
 
 **See which apps are using your graphics card, understand why, and stop what you don't need.**
 
+🌐 Website: https://shahid070.github.io/gpu-lens/
+
 GPU Lens is a free, open-source Windows app. It shows every app that's using your GPUs, explains in plain English what each one is doing, and warns you when something hidden keeps a GPU busy, such as a miner, a stuck render or a forgotten AI script.
 
 It's built for laptops with two GPUs (for example AMD or Intel integrated graphics plus an NVIDIA GPU), but it works with any GPU Windows can see.
